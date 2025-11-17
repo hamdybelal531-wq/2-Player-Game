@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>2 Player Game</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./styleXO.css" />
+    <!-- <link rel="stylesheet" href="./tailwind.config.js"> -->
+  </head>
+  <body>
+    <div class="container">
+      <div class="players flex justify-between text-white px-6 py-9">
+        <div
+          class="player1 bg-purple-600 text-white p-6 rounded-md inline-flex items-center gap-2 transition"
+        >
+          Player <span class="font-black text-[25px]">X</span>
+        </div>
+        <div
+          class="player2 bg-pink-400 text-white p-6 rounded-md inline-flex items-center gap-2 opacity-50 transition"
+        >
+          Player <span class="font-black text-[25px]">O</span>
+        </div>
+      </div>
+      <div class="Game bg-gray-100 m-auto w-[300px] lg:w-[400px]">
+        <ul class="Cards flex flex-wrap text-center justify-center">
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+          <li
+            class="w-15 h-15 lg:w-24 lg:h-20 bg-blue-400 hover:bg-blue-500 -800 p-5 m-3 text-4xl font-semibold transition cursor-pointer"
+          ></li>
+        </ul>
+      </div>
+      <div
+        class="End-Game w-full my-2 p-5 bg-indigo-500 text-white rounded-md text-2xl"
+        style="display: none"
+      ></div>
+      <div
+        class="Reset w-full my-2 p-5 bg-pink-600 hover:bg-pink-700 text-white font-semibold text-3xl rounded-md cursor-pointer"
+      >
+        Reset
+      </div>
+    </div>
+    <script src="./javaXO.js"></script>
+  </body>
+</html>
